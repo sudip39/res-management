@@ -1,0 +1,16 @@
+/* Global styles for Sweet Shop Inventory Management */
+body {
+  font-family: system-ui, sans-serif;
+  background: #f9fafb;
+  color: #222;
+  margin: 0;
+}
+
+table {
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #e5e7eb;
+  padding: 0.5rem 1rem;
+}
